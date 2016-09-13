@@ -3,10 +3,10 @@
 #### OVERVIEW
 This set of Stata do files creates a triangulated dataset, bringing together EA and MER data for FY2016 SAPR. The intent of the scorecard is to allow country teams to evaluate partners' EA progress mid year.
 
-Notes
+#### NOTES
    - This repository contains code only; raw data (in xlsx format) should be loaded onto the local machines in the `RawData` folder
 (created in the in [`00_eascorecard_initialize.do`] (https://github.com/achafetz/EA/blob/master/Scorecard/00_eascorecard_initialize.do)) where this analysis is being run. 
-   - Pilot EA data from Nigeria was used in addition to data from the ICPI Q3 Factview dataset (8/22/16), Nigeria FY15 DataNav Tool, and Nigeria FY15 PBAC
+   - Pilot EA data from Nigeria was used in addition to data from the ICPI FY16Q3 Factview dataset (8/22/16), Nigeria FY15 DataNav Tool, and Nigeria FY15 PBAC
    - Running this analysis requires Stata software
    - All do files can be run through [`_eascorecard_runall.do`] (https://github.com/achafetz/EA/blob/master/Scorecard/_eascorecard_runall.do)
 
